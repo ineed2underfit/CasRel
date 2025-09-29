@@ -1,0 +1,18 @@
+📂 文件: E:\pycharm_projects\yl_thesis\datasets\DuIE\train_data.json
+📊 句子总数: 173108
+🧩 三元组总数: 364218
+📈 平均每句三元组数: 2.10
+
+
+📂 文件: E:\pycharm_projects\yl_thesis\datasets\DuIE\dev_data.json
+📊 句子总数: 21639
+🧩 三元组总数: 45577
+📈 平均每句三元组数: 2.11
+
+
+
+DuIE：知识抽取数据集 
+repo_id: aistudio/9WzcZ3P4
+飞桨AI Studio
+📊 总体句子数: 194,747
+🧩 总三元组: 409,795
